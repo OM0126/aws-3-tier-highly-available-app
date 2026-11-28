@@ -63,7 +63,8 @@ First we create an IAM role for the EC2 instances. Attach these two policies:
 
 We will use this role later in all EC2 instances and launch templates.
 
-![IAM Role](images/01-iam-role.png)
+<img width="1627" height="343" alt="image" src="https://github.com/user-attachments/assets/9459106b-3e58-4377-baec-773d01d98c04" />
+
 
 ---
 
