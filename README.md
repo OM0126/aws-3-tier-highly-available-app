@@ -76,7 +76,10 @@ Create a VPC with CIDR block:
 10.0.0.0/16
 ```
 
-![VPC](images/02-vpc.png)
+![VPC]<img width="1433" height="574" alt="image" src="https://github.com/user-attachments/assets/771d826b-f43a-4920-a9d8-ad7ccf0bafe3" />
+<img width="1642" height="576" alt="image" src="https://github.com/user-attachments/assets/724064b7-a4fc-495c-993e-3d1add727e29" />
+
+
 
 ---
 
