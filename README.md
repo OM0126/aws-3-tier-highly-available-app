@@ -271,12 +271,20 @@ Go to **Security groups** and create these 5 security groups. For each one, fill
 | 4 | app-tier-sg | Custom TCP | 4000 | internal-lb-sg |
 | 5 | db-tier-sg | MySQL/Aurora | 3306 (automatic) | app-tier-sg |
 
+images for reff
+for extranla-lb-sg -<img width="1683" height="734" alt="image" src="https://github.com/user-attachments/assets/97f9063d-aa3a-4fcd-b3cd-bac419f1012b" />
+for web-tier-sg <img width="1683" height="734" alt="image" src="https://github.com/user-attachments/assets/ef133ec7-39b8-48ac-bad7-42e8a03b3a39" />
+for internal-lb-sg <img width="1683" height="734" alt="image" src="https://github.com/user-attachments/assets/4a50948e-05d6-4216-9b0e-c6a8bebc1943" />
+for app-tier-sg <img width="1683" height="734" alt="image" src="https://github.com/user-attachments/assets/6b9e684b-323e-4bd8-a81a-1fa07743680c" />
+for db-tier-sg <img width="1683" height="734" alt="image" src="https://github.com/user-attachments/assets/4f139067-d66c-4854-ac27-1d1b5d7cb79c" />
+
 Notes:
 
-- **app-tier-sg:** this is the app (login) tier, the backend. Everything is managed from here. We use port **4000** because our backend runs on Node.js on port 4000. This changes from language to language. For example, Django uses 8000.
+- **app-tier-sg:** this is the app (logic) tier, the backend. Everything is managed from here. We use port **4000** because our backend runs on Node.js on port 4000. This changes from language to language. For example, Django uses 8000.
 - **db-tier-sg:** when you select MySQL, the port range is filled automatically as 3306.
 
-![Security Groups](images/12-security-groups.png)
+![Security Groups]<img width="1671" height="301" alt="image" src="https://github.com/user-attachments/assets/0c28c28a-8b60-467b-94b9-d0b37cb7191a" />
+
 
 ---
 
@@ -288,7 +296,6 @@ In RDS we will:
 - Create the RDS database
 - Place it in the DB subnet group
 
-> Multi-AZ was not working for me, so I went with a single AZ database.
 
 ### Create the DB subnet group
 
@@ -298,7 +305,9 @@ In RDS we will:
 4. In **Subnets**, add the DB subnets (DB-subnet1 and DB-subnet2)
 5. Click **Create**
 
-![DB Subnet Group](images/13-db-subnet-group.png)
+![DB Subnet Group]<img width="1639" height="753" alt="image" src="https://github.com/user-attachments/assets/057a7440-ecbc-4649-8f58-537db2ad2200" />
+<img width="1592" height="179" alt="image" src="https://github.com/user-attachments/assets/c987fff0-0263-4e3b-8fdd-cf1724d550c8" />
+
 
 ### Create the database
 
@@ -314,13 +323,13 @@ In RDS we will:
    - In **Existing VPC security groups**, select **db-tier-sg**
 7. Click **Create database**
 
-![RDS Database](images/14-rds-database.png)
+![RDS Database]
+<img width="822" height="665" alt="image" src="https://github.com/user-attachments/assets/d63ef478-f708-4707-a3cc-ab99769eb9a6" />
+<img width="1624" height="193" alt="image" src="https://github.com/user-attachments/assets/33f53898-fe07-45ea-8af2-7c71f7941240" />
 
 ---
 
 ## Step 12: App Tier Overview
-
-In this step we will do the following:
 
 1. Create the app server instance and install all packages
 2. Test the connection
