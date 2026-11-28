@@ -127,6 +127,8 @@ The web subnets must have public IPs because they are exposed to the internet.
 5. Do the same for the second web subnet
 
 ![Auto-assign IP]<img width="921" height="669" alt="image" src="https://github.com/user-attachments/assets/684c2816-acb1-4aaa-858e-072148c7fb9f" />
+<img width="921" height="669" alt="image" src="https://github.com/user-attachments/assets/ac4eadc7-2d91-4486-ae7e-1828d1860d2a" />
+
 
 
 ---
