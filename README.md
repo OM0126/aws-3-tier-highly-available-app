@@ -148,7 +148,9 @@ Remember: this is an **S3 deployment**, not a GitHub deployment. We will keep ou
 3. You will see two options at the top right: **Add files** and **Add folder**. We have a full folder, not a single file, so click **Add folder**
 4. Select the downloaded `application-code` folder and upload it
 
-![S3 Code Bucket](images/05-s3-code-bucket.png)
+![S3 Code Bucket]<img width="1621" height="345" alt="image" src="https://github.com/user-attachments/assets/1f89e465-a5f1-4d18-a964-4b4c04b1d89b" />
+
+
 
 ---
 
@@ -156,7 +158,7 @@ Remember: this is an **S3 deployment**, not a GitHub deployment. We will keep ou
 
 Create one more bucket with a **unique name**. Remember this bucket name, because it is for VPC flow logs.
 
-![S3 Flow Logs Bucket](images/06-s3-flowlogs-bucket.png)
+![S3 Flow Logs Bucket]<img width="1621" height="345" alt="image" src="https://github.com/user-attachments/assets/aca02e62-3420-409d-be58-0082b22a5be7" />
 
 ### Create the VPC Flow Log
 
@@ -169,7 +171,9 @@ Create one more bucket with a **unique name**. Remember this bucket name, becaus
    - Paste it in the VPC page
 5. Keep everything else as it is and click **Create flow log**
 
-![VPC Flow Logs](images/07-vpc-flow-logs.png)
+![VPC Flow Logs]<img width="1568" height="287" alt="image" src="https://github.com/user-attachments/assets/c7f611f3-d373-4015-9e82-eda0561cf77e" />
+
+
 
 ---
 
