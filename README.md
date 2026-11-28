@@ -113,7 +113,8 @@ We use 2 zones because our application must be highly available.
 
 Click **Create subnets**.
 
-![Subnets](images/03-subnets.png)
+![Subnets]<img width="1671" height="309" alt="image" src="https://github.com/user-attachments/assets/73e46061-57d8-4bf0-bfb4-68e4a0df760b" />
+
 
 ### Turn on Auto-assign Public IP for web subnets
 
@@ -125,7 +126,8 @@ The web subnets must have public IPs because they are exposed to the internet.
 4. Click **Save**
 5. Do the same for the second web subnet
 
-![Auto-assign IP](images/04-auto-assign-ip.png)
+![Auto-assign IP]<img width="921" height="669" alt="image" src="https://github.com/user-attachments/assets/684c2816-acb1-4aaa-858e-072148c7fb9f" />
+
 
 ---
 
