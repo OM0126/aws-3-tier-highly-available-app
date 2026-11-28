@@ -180,10 +180,12 @@ Create one more bucket with a **unique name**. Remember this bucket name, becaus
 ## Step 6: Internet Gateway (IGW)
 
 1. Go to **Internet gateways** (it is part of VPC. If you cannot find it, search at the top.)
-2. Click **Create internet gateway**
-3. **Attach** it to your VPC
+2. add name 
+3. Click **Create internet gateway**
+4. **Attach** it to your VPC(we can see this at top right)
 
-![Internet Gateway](images/08-igw.png)
+![Internet Gateway]<img width="1662" height="190" alt="image" src="https://github.com/user-attachments/assets/25747bc3-5182-4583-a371-bf0dbdd0722f" />
+
 
 ---
 
@@ -199,7 +201,9 @@ Create one more bucket with a **unique name**. Remember this bucket name, becaus
 6. Select the public subnets we want to expose to the internet. Here these are **web-tier-subnet1** and **web-tier-subnet2**
 7. Click **Save associations**
 
-![Public Route Table](images/09-public-route-table.png)
+![Public Route Table]<img width="1669" height="344" alt="image" src="https://github.com/user-attachments/assets/6669fdfd-2bdb-4148-89a4-ccf139220b82" />
+<img width="1737" height="512" alt="image" src="https://github.com/user-attachments/assets/6e6ef1b4-77c1-4c78-8431-067d80a8a31f" />
+
 
 ---
 
@@ -218,11 +222,15 @@ We need **2 NAT Gateways** (one in each zone) to keep the app highly available.
 
 Same steps, but select **web-tier-subnet2**. Everything else is the same.
 
-![NAT Gateways](images/10-nat-gateways.png)
+![NAT Gateways] NAT-1<img width="1490" height="791" alt="image" src="https://github.com/user-attachments/assets/10a143a0-29e9-4046-85d6-9a2733033497" />
+NAT-2<img width="1490" height="791" alt="image" src="https://github.com/user-attachments/assets/2abf7721-2fe9-48e1-a8a4-72a15c80c084" />
+<img width="1687" height="200" alt="image" src="https://github.com/user-attachments/assets/efb0d619-1d41-4953-9707-c365b1ebb870" />
+
+
 
 ---
 
-## Step 9: Private Route Tables (for app subnets)
+## Step 9: Private Route Tables (for app subnets)--> FOR THIS GO TO ROUTE TABLE ONLY 
 
 We need a separate route table for each app subnet.
 
@@ -230,19 +238,24 @@ We need a separate route table for each app subnet.
 
 1. Click **Create route table**, add a name and select the VPC
 2. Click **Actions** → **Edit routes**
-3. Add route:
+3. Add route:images/09-public-route-table.png)
    - **Destination:** `0.0.0.0/0`
    - **Target:** NAT Gateway 1
 4. Click **Save changes**
 5. Click **Actions** → **Edit subnet associations**
-6. Select **app-tier-subnet1**
+6. Select **app-tier-subnet1**(SELECT ONLY ONE SEE PIC I HAVE ADDED FOR REFF)
 7. Save
 
 ### Route table for app-tier-subnet2
 
 Create one more route table and do everything the same, but use **NAT Gateway 2** and **app-tier-subnet2**.
 
-![Private Route Tables](images/11-private-route-tables.png)
+![Private Route Tables]<img width="1481" height="292" alt="image" src="https://github.com/user-attachments/assets/cabc3a68-ab45-46b6-a0da-dea38deea9c0" />
+<img width="1466" height="433" alt="image" src="https://github.com/user-attachments/assets/b03e4ebe-61fb-42f5-b9e3-4bb1fae22b7e" />
+<img width="1644" height="443" alt="image" src="https://github.com/user-attachments/assets/3b8e7463-72ab-4069-9cd3-89efa38fc4a2" />
+<img width="1644" height="443" alt="image" src="https://github.com/user-attachments/assets/f1e7240f-3495-4680-b3d5-c0218c6cac0a" />
+
+<img width="1644" height="193" alt="image" src="https://github.com/user-attachments/assets/528b151f-b8fc-4b62-bea0-94a3c988d83b" />
 
 ---
 
