@@ -351,16 +351,18 @@ Go to EC2 and launch an instance:
 - **OS:** Amazon Linux (you can pick any machine you want. I am using Amazon Linux.)
 - **Key pair:** go with the default value (proceed without a key pair). Why? Because we use the IAM role (with Systems Manager) to access the instance, so we do not need a key pair.
 - **Network settings:** click **Edit**
-  - **VPC:** select our VPC
+  - **VPC:** select  VPC
   - **Subnet:** select **app-tier-subnet** (you will see 2 subnets. Select only one for this test.)
   - **Firewall (security groups):** Select existing security group → **app-tier-sg**
 - **Advanced details:**
   - **IAM instance profile:** select the IAM role you created for this project
 - Click **Launch instance**
 
-![App Server Test Instance](images/15-app-server-test.png)
+![App Server Test Instance]<img width="950" height="721" alt="image" src="https://github.com/user-attachments/assets/b462ac15-1759-4cfc-8601-ece68dd12e6d" />
+
 
 Now connect to the instance.
+<img width="1653" height="758" alt="image" src="https://github.com/user-attachments/assets/0c75d825-844f-45e2-a9f9-b54b015bf9f4" />
 
 ---
 
@@ -420,7 +422,7 @@ Now type `exit`.
 
 This shows clearly that our backend can connect to the database.
 
-![MySQL Connection](images/16-mysql-connection.png)
+
 
 ---
 
@@ -493,20 +495,21 @@ pm2 save                # Save the current configuration
 curl http://localhost:4000/health   # Health check
 ```
 
-![App Health Check](images/17-app-health-check.png)
+
 
 ---
 
 ## Step 19: Create the AMI for the App Tier
 
 Next we create an **AMI** for the app tier, then an **Auto Scaling Group**, and use an **Internal Load Balancer** to run app servers across multiple Availability Zones.
-
+<img width="1653" height="758" alt="image" src="https://github.com/user-attachments/assets/1f8b0d04-5daa-473c-8cbd-e2f7f0d3bb4c" />
 1. Go to the **Instances** dashboard and click on the instance
 2. Check that everything is working
 3. Click **Actions** → **Image and templates** → **Create image**
 4. In image details, enter the basic things like name and all
 
-![App AMI](images/18-app-ami.png)
+![App AMI]<img width="1653" height="758" alt="image" src="https://github.com/user-attachments/assets/28cdd2fd-833b-449b-a89b-ae439354b9a2" />
+
 
 ---
 
@@ -525,7 +528,8 @@ A target group is part of EC2. You can find it under **Load Balancing** in the E
 
 After creating it, check whether the AMI is available. If not, wait. The AMI takes about **5 to 7 minutes** to be ready.
 
-![App Target Group](images/19-app-target-group.png)
+![App Target Group]<img width="1673" height="810" alt="image" src="https://github.com/user-attachments/assets/e688c82b-a5cd-46db-a4a9-3c2f04cc3071" />
+
 
 ---
 
@@ -547,7 +551,8 @@ Go to **Launch templates** → **Create launch template**.
 
 > Before moving to the next step, check that the AMI is ready.
 
-![App Launch Template](images/20-app-launch-template.png)
+![App Launch Template]<img width="1673" height="810" alt="image" src="https://github.com/user-attachments/assets/cd6d311a-e762-4121-9e77-2ff3382dc8a2" />
+
 
 ---
 
@@ -565,7 +570,8 @@ Go to **Load balancers** → **Create load balancer**.
 8. **Listeners and routing:** in **Target group**, select `appserver-tg`
 9. Click **Create load balancer**
 
-![Internal Load Balancer](images/21-internal-lb.png)
+![Internal Load Balancer]<img width="1078" height="855" alt="image" src="https://github.com/user-attachments/assets/9a08314a-63f1-41ec-9361-eeb2bc4b1750" />
+
 
 ---
 
