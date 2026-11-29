@@ -281,7 +281,7 @@ for db-tier-sg <img width="1683" height="734" alt="image" src="https://github.co
 Notes:
 
 - **app-tier-sg:** this is the app (logic) tier, the backend. Everything is managed from here. We use port **4000** because our backend runs on Node.js on port 4000. This changes from language to language. For example, Django uses 8000.
-- **db-tier-sg:** when you select MySQL, the port range is filled automatically as 3306.
+- **db-tier-sg:** when you select MySQL, the port range is filled automatically as 3306.test
 
 ![Security Groups]<img width="1671" height="301" alt="image" src="https://github.com/user-attachments/assets/0c28c28a-8b60-467b-94b9-d0b37cb7191a" />
 
@@ -882,7 +882,14 @@ This load balancer is exposed to the internet.
 14. **Add tag:** Key `Name`, Value `web-server` (so you can recognize which one is which)
 15. Create the Auto Scaling group
 
-![Web Auto Scaling Group](images/33-web-asg.png)
+![Web Auto Scaling Group]<img width="1664" height="826" alt="image" src="https://github.com/user-attachments/assets/74027331-52c6-4982-9b51-d1b6f2011062" />
+<img width="1273" height="761" alt="image" src="https://github.com/user-attachments/assets/f8981ea4-2fda-4828-9f8d-6e8991e0d1d0" />
+<img width="1280" height="664" alt="image" src="https://github.com/user-attachments/assets/6cdf3a56-425a-4ab2-9515-601c3881d369" />
+<img width="1276" height="593" alt="image" src="https://github.com/user-attachments/assets/a5644fdd-3547-4ca0-9070-fb25d5b021a0" />
+<img width="1276" height="593" alt="image" src="https://github.com/user-attachments/assets/f4abd075-9699-4b56-b2ca-1175f93ea0a6" />
+<img width="1276" height="593" alt="image" src="https://github.com/user-attachments/assets/4f0bdb4b-9d90-470c-9f33-3c433c1d9afe" />
+<img width="1725" height="858" alt="image" src="https://github.com/user-attachments/assets/9d18eba1-0498-4d76-b960-34dc2e1b962c" />
+
 
 ---
 
