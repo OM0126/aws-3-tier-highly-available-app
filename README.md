@@ -760,7 +760,8 @@ sudo chkconfig nginx on
 
 Done!
 
-![Web Server Setup](images/27-web-server-setup.png)
+![Web Server Setup]<img width="1664" height="826" alt="image" src="https://github.com/user-attachments/assets/45ddf7e1-a492-421b-9ddd-e439b2173c89" />
+
 
 ---
 
