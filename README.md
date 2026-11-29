@@ -624,6 +624,7 @@ We need to create **3 SNS topics**, for 3 different use cases:
 9. Click **Create subscription**
 10. Go to your mail. A confirmation mail will come. Accept it.
 11. Go back to SNS. You should see **Status: Confirmed**
+12. ADD TAG WITH Name-->app-server(so that u can find ur instances easily) 
 
 Repeat the same steps for the web server topic and the CloudWatch topic.
 
@@ -646,6 +647,10 @@ The Auto Scaling for `appserver-asg` is done.
 <img width="1893" height="778" alt="image" src="https://github.com/user-attachments/assets/e060f2b4-6a52-4f8e-96a3-6296bd86534d" />
 
 
+
+NOW ONCE CHECK EC2 U CAN SEE UR app-server instances will be live 
+<img width="1698" height="220" alt="image" src="https://github.com/user-attachments/assets/f617f730-e253-4a08-9ccb-94e29f0b8a77" />
+
 ---
 
 ## Step 26: Create the Web Server Test Instance
@@ -665,7 +670,6 @@ First create the instance:
   - **IAM instance profile:** select the IAM role you created for this project
 - Click **Launch instance**
 
-![Web Server Test Instance](images/25-web-server-test.png)
 
 ---
 
@@ -687,7 +691,6 @@ proxy_pass http://<Your-Internal-LoadBalancer-DNS>:80/;
 
 > `nginx.conf` is used on the web side. The web server needs to know which internal load balancer to send traffic to. That is why we change this file and add our app server DNS name.
 
-![nginx.conf](images/26-nginx-conf.png)
 
 ---
 
@@ -775,8 +778,9 @@ Now we connect to `web-server-test` using its public IP.
 6. Open `http://<your-public-ip>` in the browser
 
 It should work.
+u can check the ur i have opened with IPv4 
+<img width="1742" height="822" alt="image" src="https://github.com/user-attachments/assets/cdd0e1a3-6f5a-42dc-9854-b2a5f2f0212e" />
 
-![Web App Working](images/28-web-app-working.png)
 
 ---
 
@@ -800,7 +804,8 @@ Now we do the same for the web server what we did for the app server:
 
 Go to **Images → AMIs** and check if your image is pending or available. The AMI usually takes 5 to 6 minutes. Meanwhile, we create the target group.
 
-![Web AMI](images/29-web-ami.png)
+![Web AMI]<img width="1742" height="822" alt="image" src="https://github.com/user-attachments/assets/78634cae-7348-45b7-a472-d328c21c4b6f" />
+
 
 ### 30.2 Create the Web Target Group
 
@@ -816,7 +821,8 @@ Go to **Images → AMIs** and check if your image is pending or available. The A
 6. Click **Next** two times
 7. At last, click **Create target group**
 
-![Web Target Group](images/30-web-target-group.png)
+![Web Target Group]<img width="1742" height="822" alt="image" src="https://github.com/user-attachments/assets/9f594a67-50ec-4325-bac9-2215e72cc3de" />
+
 
 ### 30.3 Create the Web Launch Template
 
@@ -830,7 +836,10 @@ Go to **Images → AMIs** and check if your image is pending or available. The A
 8. **Advanced details → IAM instance profile:** select the IAM role you created for this project
 9. Click **Create launch template**
 
-![Web Launch Template](images/31-web-launch-template.png)
+![Web Launch Template]<img width="863" height="367" alt="image" src="https://github.com/user-attachments/assets/31ada68f-139a-4e18-bb81-8d4e853791d9" />
+<img width="852" height="796" alt="image" src="https://github.com/user-attachments/assets/a39dcae4-f306-4c6e-a099-078b6888b635" />
+<img width="1663" height="794" alt="image" src="https://github.com/user-attachments/assets/4d1d7892-541b-4864-a668-ec6492b14492" />
+
 
 ### 30.4 Create the External Load Balancer
 
@@ -846,7 +855,9 @@ This load balancer is exposed to the internet.
 8. **Listeners and routing → Target group:** select `web-server-tg`
 9. Click **Create load balancer**
 
-![External Load Balancer](images/32-external-lb.png)
+![External Load Balancer]<img width="1663" height="794" alt="image" src="https://github.com/user-attachments/assets/c813ca61-7e75-48cd-8f7e-8ec286a74bbc" />
+<img width="1079" height="869" alt="image" src="https://github.com/user-attachments/assets/9adf5067-1026-4725-8215-2d68028f4aa9" />
+
 
 ### 30.5 Create the Web Auto Scaling Group
 
