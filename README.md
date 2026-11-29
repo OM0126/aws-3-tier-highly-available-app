@@ -627,7 +627,12 @@ We need to create **3 SNS topics**, for 3 different use cases:
 
 Repeat the same steps for the web server topic and the CloudWatch topic.
 
-![SNS Topics](images/23-sns-topics.png)
+![SNS Topics]<img width="1346" height="442" alt="image" src="https://github.com/user-attachments/assets/36e726eb-12bf-4c65-b816-7aee9faa3372" />
+<img width="1305" height="550" alt="image" src="https://github.com/user-attachments/assets/41f47209-149b-41b5-a4f6-497acec17047" />
+<img width="933" height="365" alt="image" src="https://github.com/user-attachments/assets/f5d49b96-8f3f-425c-9377-bd6e8980d454" />
+<img width="547" height="260" alt="image" src="https://github.com/user-attachments/assets/4ddef942-7bb6-4f80-ac1e-6d9c1c4d7f9d" />
+<img width="1725" height="408" alt="image" src="https://github.com/user-attachments/assets/49288a90-9ef0-4ae6-91a9-bfbfaa46e333" />
+
 
 ---
 
@@ -637,7 +642,9 @@ Now go back to the Auto Scaling Group setup. On the **notifications** page, add 
 
 The Auto Scaling for `appserver-asg` is done.
 
-![App ASG Done](images/24-app-asg-done.png)
+![App ASG Done]<img width="1628" height="553" alt="image" src="https://github.com/user-attachments/assets/4ebdea86-491d-4b35-8ab1-b6d2efae5f62" />
+<img width="1893" height="778" alt="image" src="https://github.com/user-attachments/assets/e060f2b4-6a52-4f8e-96a3-6296bd86534d" />
+
 
 ---
 
