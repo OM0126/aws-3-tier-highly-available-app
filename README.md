@@ -899,7 +899,10 @@ This load balancer is exposed to the internet.
 2. Copy the **DNS name**
 3. Paste it in Chrome: `http://<your-dns-name>`
 
-![Load Balancer DNS Test](images/34-lb-dns-test.png)
+![Load Balancer DNS Test]<img width="1725" height="858" alt="image" src="https://github.com/user-attachments/assets/7d6a2c0c-a0f4-4267-b124-6227e1522d8b" />
+<img width="1836" height="254" alt="image" src="https://github.com/user-attachments/assets/27a24308-73ea-4026-bb3f-e0c7f2d4bc59" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/13903fa9-dab6-4968-9335-7d0ac0fd65ce" />
+
 
 The DNS name is long and complex, so we use Route 53 to make it simple.
 
@@ -917,7 +920,9 @@ The DNS name is long and complex, so we use Route 53 to make it simple.
 4. Add a tag if you want. I am using Key `Name` and Value the same as my domain name
 5. Click **Create hosted zone**
 
-![Hosted Zone](images/35-hosted-zone.png)
+![Hosted Zone]<img width="1366" height="438" alt="image" src="https://github.com/user-attachments/assets/200936a9-bc90-41d5-88d2-f539b27ef828" />
+
+
 
 ### Create a record
 
@@ -930,7 +935,8 @@ The DNS name is long and complex, so we use Route 53 to make it simple.
 7. **Load balancer:** choose `web-server-lb` (the dualstack one). Do **not** choose the internal `app-server` load balancer.
 8. Click **Create record**
 
-![Route 53 Record](images/36-route53-record.png)
+![Route 53 Record] <img width="1360" height="587" alt="image" src="https://github.com/user-attachments/assets/de761d2e-a842-466c-9f21-34d1b4640405" />
+
 
 ---
 
@@ -946,7 +952,15 @@ The DNS name is long and complex, so we use Route 53 to make it simple.
 8. **Alarm name:** `web-server-alarm`
 9. Click **Next**, then **Create alarm**
 
-![CloudWatch Alarm](images/37-cloudwatch-alarm.png)
+![CloudWatch Alarm]<img width="1685" height="468" alt="image" src="https://github.com/user-attachments/assets/ebfa782d-67d3-4fca-af63-aa917dbba671" />
+<img width="1816" height="652" alt="image" src="https://github.com/user-attachments/assets/96178b17-d9cb-4d96-aef0-f021670ddc3a" />
+<img width="1816" height="652" alt="image" src="https://github.com/user-attachments/assets/82de662f-8c9d-4fe5-b9de-9db5543afbd1" />
+<img width="1816" height="652" alt="image" src="https://github.com/user-attachments/assets/ea685e4a-3013-4c23-9fce-ce07c99007e2" />
+<img width="1816" height="652" alt="image" src="https://github.com/user-attachments/assets/55527dba-eb9b-4c30-a4ef-8fdaa42b867b" />
+<img width="1226" height="670" alt="image" src="https://github.com/user-attachments/assets/86424908-68ed-45eb-881d-4a7c4653c736" />
+<img width="650" height="406" alt="image" src="https://github.com/user-attachments/assets/92a00243-47d3-43a4-94e9-aec0bd799c2a" />
+<img width="1678" height="289" alt="image" src="https://github.com/user-attachments/assets/957e5fa9-c1f7-4950-a1a7-5ba494ee67ee" />
+
 
 ---
 
@@ -961,7 +975,8 @@ CloudTrail continuously logs every action taken in your cloud environment, so yo
 5. Click **Next**, then **Next** again
 6. Click **Create trail**
 
-![CloudTrail](images/38-cloudtrail.png)
+![CloudTrail]<img width="1736" height="282" alt="image" src="https://github.com/user-attachments/assets/8a49d3ad-9aaf-46ee-8939-27e7edb1ee35" />
+
 
 ---
 
@@ -969,11 +984,11 @@ CloudTrail continuously logs every action taken in your cloud environment, so yo
 
 Your entire **3-tier application** is ready.
 
-![Final Output](images/39-final-output.png)
 
----
+u can see the url we have opned with www.okomk.com
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0ee5e742-bc04-4afa-8e00-d0bd599f5cd1" />
 
-## Author
 
-**Om Yengantiwar**
-GitHub: [OM0126](https://github.com/OM0126)
+
+
+
