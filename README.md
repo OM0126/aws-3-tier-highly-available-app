@@ -595,7 +595,11 @@ Go to **Auto Scaling** → **Create Auto Scaling group**.
 
 (Notifications are added in the next step, so come back here after you create the SNS topics.)
 
-![App Auto Scaling Group](images/22-app-asg.png)
+![App Auto Scaling Group]<img width="1089" height="815" alt="image" src="https://github.com/user-attachments/assets/0c2a90f9-dc3c-4c47-ac58-31225adf313b" />
+<img width="711" height="543" alt="image" src="https://github.com/user-attachments/assets/4acdfec7-dd9d-414b-b901-8751152df6dd" />
+<img width="1312" height="651" alt="image" src="https://github.com/user-attachments/assets/d775cbd5-4a2f-4d63-af35-2a3c2e69b2ba" />
+<img width="1045" height="832" alt="image" src="https://github.com/user-attachments/assets/f5c6f0f3-6362-4c54-b18f-020686b2412c" />
+
 
 ---
 
