@@ -16,7 +16,8 @@ We use **2 Availability Zones** (`us-east-1a` and `us-east-1b`) so the applicati
 
 ## Architecture
 
-Architecture Diagram<img width="1214" height="548" alt="3TierArch 0486e7150e53d305d1c2" src="https://github.com/user-attachments/assets/9975a57f-c1da-42e1-aaad-3d6eb7044314" />
+Architecture Diagram<img width="1382" height="721" alt="346263460-3e46931f-0802-48a7-b044-22cd2afde467" src="https://github.com/user-attachments/assets/06fd1521-c0f1-4e26-9b2d-b5cc8e5fc34e" />
+
 
 
 Traffic flow:
